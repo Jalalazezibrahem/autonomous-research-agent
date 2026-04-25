@@ -1,0 +1,47 @@
+2026-04-26 01:01:12,296 - utils - INFO - ToolRegistry initialized
+2026-04-26 01:01:12,296 - utils - INFO - ResearchAgentV3 initialized
+2026-04-26 01:04:24,125 - utils - INFO - ResearchAgent initialized
+2026-04-26 01:04:24,735 - utils - INFO - ResearchAgentV2 initialized
+2026-04-26 01:04:25,122 - utils - INFO - ToolRegistry initialized
+2026-04-26 01:04:25,122 - utils - INFO - ResearchAgentV3 initialized
+2026-04-26 01:04:25,123 - utils - INFO - Searching web for: Python programming, max_results: 2
+2026-04-26 01:04:26,229 - primp - INFO - response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Python%20programming 200
+2026-04-26 01:04:26,637 - primp - INFO - response: https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&titles=Python%20%28programming%20language%29&explaintext=0&exintro=0&redirects=1 200
+2026-04-26 01:04:26,760 - primp - INFO - response: https://grokipedia.com/api/typeahead?query=Python+programming&limit=1 200
+2026-04-26 01:04:26,909 - utils - INFO - Found 2 results
+2026-04-26 01:04:26,910 - utils - INFO - ToolRegistry initialized
+2026-04-26 01:06:01,492 - utils - INFO - ResearchAgent initialized
+2026-04-26 01:06:01,493 - utils - INFO - Planning for query: Python programming
+2026-04-26 01:06:02,940 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 01:06:03,095 - utils - ERROR - Planner Error: Error code: 404 - {'error': {'message': 'No endpoints found for deepseek/deepseek-chat-v3-0324:free.', 'code': 404}, 'user_id': 'user_3CoF6tv9ii1cIMSrc0EN2IP6RiY'}
+2026-04-26 01:06:03,096 - utils - INFO - Using fallback queries
+2026-04-26 01:06:03,096 - utils - INFO - ResearchAgentV2 initialized
+2026-04-26 01:06:03,097 - utils - INFO - Thinking for query: Python programming
+2026-04-26 01:06:03,490 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 01:06:03,638 - utils - ERROR - Think Error: Error code: 404 - {'error': {'message': 'No endpoints found for deepseek/deepseek-chat-v3-0324:free.', 'code': 404}, 'user_id': 'user_3CoF6tv9ii1cIMSrc0EN2IP6RiY'}
+2026-04-26 01:06:03,639 - utils - INFO - ToolRegistry initialized
+2026-04-26 01:06:03,639 - utils - INFO - ResearchAgentV3 initialized
+2026-04-26 01:06:03,640 - utils - INFO - V3 thinking for query: Python programming
+2026-04-26 01:06:04,027 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-26 01:06:04,028 - utils - ERROR - V3 Think Error: Error code: 404 - {'error': {'message': 'No endpoints found for deepseek/deepseek-chat-v3-0324:free.', 'code': 404}, 'user_id': 'user_3CoF6tv9ii1cIMSrc0EN2IP6RiY'}
+2026-04-26 01:06:30,652 - utils - INFO - ResearchAgent initialized
+2026-04-26 01:06:30,652 - utils - INFO - Planning for query: Python programming
+2026-04-26 01:06:33,991 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 01:06:34,157 - utils - INFO - Planning completed successfully
+2026-04-26 01:06:34,159 - utils - INFO - ResearchAgentV2 initialized
+2026-04-26 01:06:34,159 - utils - INFO - Thinking for query: Python programming
+2026-04-26 01:06:36,529 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 01:06:36,696 - utils - INFO - ToolRegistry initialized
+2026-04-26 01:06:36,696 - utils - INFO - ResearchAgentV3 initialized
+2026-04-26 01:06:36,696 - utils - INFO - V3 thinking for query: Python programming
+2026-04-26 01:06:38,570 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-26 01:06:55,104 - utils - INFO - ResearchAgent initialized
+2026-04-26 01:06:55,691 - utils - INFO - ResearchAgentV2 initialized
+2026-04-26 01:06:56,056 - utils - INFO - ToolRegistry initialized
+2026-04-26 01:06:56,056 - utils - INFO - ResearchAgentV3 initialized
+2026-04-26 01:06:56,057 - utils - INFO - Searching web for: Python programming, max_results: 2
+2026-04-26 01:06:56,823 - primp - INFO - response: https://grokipedia.com/api/typeahead?query=Python+programming&limit=1 200
+2026-04-26 01:06:57,074 - primp - INFO - response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=Python%20programming 200
+2026-04-26 01:06:57,364 - primp - INFO - response: https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&titles=Python%20%28programming%20language%29&explaintext=0&exintro=0&redirects=1 200
+2026-04-26 01:06:57,366 - utils - INFO - Found 2 results
+2026-04-26 01:06:57,366 - utils - INFO - ToolRegistry initialized
